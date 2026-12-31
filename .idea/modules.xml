@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/baseball_salaries.iml" filepath="$PROJECT_DIR$/baseball_salaries.iml" />
+      <module fileurl="file://$PROJECT_DIR$/data/baseball_salaries.iml" filepath="$PROJECT_DIR$/data/baseball_salaries.iml" />
     </modules>
   </component>
 </project>
